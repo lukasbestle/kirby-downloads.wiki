@@ -1,0 +1,30 @@
+## 1. Enable the block
+
+You can use the Downloads block with the Kirby `blocks` and `layout` fields. You need to enable the block in the blueprint for each field where you want to use the block:
+
+```yaml
+fields:
+  text:
+    label: Blocks
+    type: blocks
+    fieldsets:
+      - downloads
+      # other block types...
+```
+
+Of course you can [customize the list of blocks](https://getkirby.com/docs/reference/panel/fields/blocks#defining-fieldsets) even more, e.g. with groups.
+
+## 2. Add styling for your site frontend
+
+The block comes with a default block snippet, but without any CSS code for the site frontend. This allows you to adapt the design of the block to your site.
+
+## Next steps
+
+Congratulations, the Downloads Block plugin should now be ready to go! You can now [create your first block](Usage).
+
+If you want, you can set up the following features:
+
+### Optional features
+
+- [Custom block snippet](Custom-block-snippet)
+- [Progressively enhanced filters and search](Progressively-enhanced-filters-and-search)
