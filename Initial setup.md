@@ -1,4 +1,10 @@
-## 1. Enable the block
+## 1. Configure the file blueprint
+
+The Downloads block makes heavy use of file metadata if you configured the `lukasbestle.downloads.fields` option. Make sure that each of your downloads has the metadata set in its meta `.txt` file (files where a field query returns an empty value are still displayed, but of course can't be filtered by that field).
+
+To allow editors to set the metadata, add fields to the download file blueprint in `/site/blueprints/files/` (e.g. `download.yml`).
+
+## 2. Enable the block
 
 You can use the Downloads block with the Kirby `blocks` and `layout` fields. You need to enable the block in the blueprint for each field where you want to use the block:
 
@@ -14,7 +20,7 @@ fields:
 
 Of course you can [customize the list of blocks](https://getkirby.com/docs/reference/panel/fields/blocks#defining-fieldsets) even more, e.g. with groups.
 
-## 2. Add styling for your site frontend
+## 3. Add styling for your site frontend
 
 The block comes with a default block snippet, but without any CSS code for the site frontend. This allows you to adapt the design of the block to your site.
 
