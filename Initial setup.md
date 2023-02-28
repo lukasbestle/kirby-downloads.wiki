@@ -4,6 +4,8 @@ The Downloads block makes heavy use of file metadata if you configured the `luka
 
 To allow editors to set the metadata, add fields to the download file blueprint in `/site/blueprints/files/` (e.g. `download.yml`).
 
+To make the frontend search work, you also need to add a `title` field to the download file blueprint (searching through the filenames is unfortunately not possible with Kirby's core search component; get in touch if you need this feature). The `title` field will also be displayed as the "human-readable" file title in the default block snippet.
+
 ## 2. Enable the block
 
 You can use the Downloads block with the Kirby `blocks` and `layout` fields. You need to enable the block in the blueprint for each field where you want to use the block:

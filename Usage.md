@@ -26,7 +26,7 @@ The **"Manual" mode** allows you to manually select downloads. The list automati
 
 The "Interface" tab controls the user interface in the site frontend.
 
-If you enable the **search toggle**, visitors will be able to search through the filenames of the downloads that are displayed in the block.
+If you enable the **search toggle**, visitors will be able to search through the title fields of the downloads that are displayed in the block.
 
 The **filters list** allows you to define fields that can be used by visitors to filter the list of downloads. These fields do *not* have to match (but can match) the filters you used to select the downloads for the block.
 
