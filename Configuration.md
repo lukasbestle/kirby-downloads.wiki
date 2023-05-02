@@ -14,6 +14,10 @@ return [
     // defaults to none (only manual selection of files)
     'fields' => null, // e.g. `['content.product' => 'Relevant product']`
 
+    // Number of downloads to list per pagination page;
+    // can be set to `null` to disable pagination
+    'paginate' => 15,
+
     // File template of the download files inside the `path`;
     // defaults to any template
     'template' => null, // e.g. `'download'`
@@ -31,16 +35,45 @@ This option allows you to define which fields can be used as filters both inside
 
 The key of each element is a [Kirby query](https://getkirby.com/docs/guide/blueprints/query-language) that operates on each `File` object. E.g. you can use `content.product` to access a content field, `extension` to call a file method directly or even `content.tags.split(",")` to use field methods.
 
-The value of each element is the label that will be used in the Panel and in the frontend user interface. It can either be a string like `'Relevant product'` or an array with translations for different languages like:
+The value of each element defines the labels that will be used for the field and its options in the Panel and in the frontend user interface. The following syntaxes are supported:
+
+- A string like `'Relevant product'` to define a fixed label for the field
+- An array with `label` and `options` keys, optionally with translations for different languages:
 
 ```php
 [
-  'en' => 'Relevant product',
-  'de' => 'Relevantes Produkt'
+  // fixed label of the field itself...
+  'label' => 'Relevant product',
+
+  // ...optionally with translations
+  'label' => [
+    'en' => 'Relevant product',
+    'de' => 'Relevantes Produkt'
+  ],
+
+  // labels for each of the options;
+  // options that don't exist for any file are ignored
+  // and missing options automatically fall back to the
+  // option value
+  'options' => [
+    // key: option value
+    // value: label...
+    'bowl' => 'Bowl',
+
+    // ...optionally translated
+    'cup' => [
+      'en' => 'Cup',
+      'de' => 'Tasse'
+    ]
+  ]
 ]
 ```
 
 If the `fields` option is not set at all, filters are completely disabled. It is still possible to use the block with manual file selection and frontend search. This mode can be useful if your downloads don't have elaborate metadata.
+
+### `paginate` option
+
+You can set this option to any integer to change the number of results per page or set it to `null` to disable pagination (all results will be displayed at once).
 
 ## Initial setup
 
