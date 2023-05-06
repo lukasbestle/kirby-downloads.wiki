@@ -37,33 +37,34 @@ The key of each element is a [Kirby query](https://getkirby.com/docs/guide/bluep
 
 The value of each element defines the labels that will be used for the field and its options in the Panel and in the frontend user interface. The following syntaxes are supported:
 
-- A string like `'Relevant product'` to define a fixed label for the field
+- A string like `'content.product' => 'Relevant product'` to define a fixed label for the field
 - An array with `label` and `options` keys, optionally with translations for different languages:
 
 ```php
-[
-  // fixed label of the field itself...
-  'label' => 'Relevant product',
-
-  // ...optionally with translations
-  'label' => [
-    'en' => 'Relevant product',
-    'de' => 'Relevantes Produkt'
-  ],
-
-  // labels for each of the options;
-  // options that don't exist for any file are ignored
-  // and missing options automatically fall back to the
-  // option value
-  'options' => [
-    // key: option value
-    // value: label...
-    'bowl' => 'Bowl',
-
-    // ...optionally translated
-    'cup' => [
-      'en' => 'Cup',
-      'de' => 'Tasse'
+'fields' => [
+  'content.product' => [
+    // fixed label of the field itself...
+    'label' => 'Relevant product',
+  
+    // ...optionally with translations
+    'label' => [
+      'en' => 'Relevant product',
+      'de' => 'Relevantes Produkt'
+    ],
+  
+    // labels for each of the options;
+    // options that don't exist for any file are ignored and
+    // missing options automatically fall back to the option value
+    'options' => [
+      // key: option value
+      // value: label...
+      'bowl' => 'Bowl',
+  
+      // ...optionally translated
+      'cup' => [
+        'en' => 'Cup',
+        'de' => 'Tasse'
+      ]
     ]
   ]
 ]
