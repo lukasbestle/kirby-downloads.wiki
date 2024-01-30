@@ -1,6 +1,6 @@
-# Downloads Block for Kirby 3 – Documentation
+# Downloads Block for Kirby – Documentation
 
-Welcome to the documentation of the Downloads Block plugin for Kirby 3. The docs will show you how to set up the plugin initially, how to configure the file source and filter fields and how to use the plugin.
+Welcome to the documentation of the Downloads Block plugin for Kirby. The docs will show you how to set up the plugin initially, how to configure the file source and filter fields and how to use the plugin.
 
 ## Installation and Setup
 
