@@ -18,6 +18,10 @@ return [
     // can be set to `null` to disable pagination
     'paginate' => 15,
 
+	// Whether search can be enabled in the Panel;
+	// defaults to search being an option
+	'search' => true,
+
     // File template of the download files inside the `path`;
     // defaults to any template
     'template' => null, // e.g. `'download'`
@@ -75,6 +79,10 @@ If the `fields` option is not set at all, filters are completely disabled. It is
 ### `paginate` option
 
 You can set this option to any integer to change the number of results per page or set it to `null` to disable pagination (all results will be displayed at once).
+
+### `search` option
+
+You can set this option to `false` if you don't want to allow editors to enable search via the "Interface" settings in the block.
 
 ## Initial setup
 

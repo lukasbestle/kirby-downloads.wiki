@@ -24,7 +24,7 @@ The **"Manual" mode** allows you to manually select downloads. The list automati
 
 <img src="interface.png" width="800" alt="Screenshot of the interface tab">
 
-The "Interface" tab controls the user interface in the site frontend.
+The "Interface" tab controls the user interface in the site frontend. This tab will be hidden if both the fields and search options were disabled in the [site configuration](Configuration).
 
 If you enable the **search toggle**, visitors will be able to search through the title fields of the downloads that are displayed in the block.
 
